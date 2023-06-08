@@ -4,22 +4,56 @@
 対応サーバー: すべて  
 可能な値: `none|hiragana|ime`
 
+チャットメッセージの日本語変換モードを指定します。
+|値|説明|
+|:-:|:-:|
+|none|変換を一切行わない|
+|hiragana|ひらがなに変換します|
+|ime|Google日本語入力のAPIを使用して変換します|
+
+
 ### shouldSendPluginMessage
 対応サーバー: Spigot  
 可能な値: `Boolean`
+
+PluginMessageを使用してSeleneChatを実行しているプロキシサーバー(Bungeecord,Velocity)にメッセージ内容を送るかどうか。
+
 
 ### shouldReceivePluginMessage
 対応サーバー: Bungeecord, Velocity  
 可能な値: `Boolean`
 
+SeleneChatを実行しているSpigotサーバーからPluginMessageを受け取るかどうか。
+
+
 ### shouldShowServerName
 対応サーバー: Bungeecord, Velocity  
 可能な値: `Boolean`
+
+
 
 ### chatFormat
 対応サーバー: すべて  
 可能な値: `String`
 
+チャットのフォーマットを指定します。  
+MiniMessageのタグを使うことができます。  
+https://docs.advntr.dev/minimessage/format.html
+|タグ|説明|例|
+|:-:|:-:|:-:|
+|`<username>`|発言者のディスプレイネーム|`<username>`|
+|`<servername:[prefix]:[suffix]>`|発言者がいるサーバー名<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<servername: (:)>`|
+|`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは`chatFormatMessage`で指定する|`<message>`|
+
+
 ### chatFormatMessage
 対応サーバー: すべて  
 可能な値: `String`
+
+チャットのメッセージのフォーマットを指定します。  
+MiniMessageのタグを使うことができます。  
+https://docs.advntr.dev/minimessage/format.html
+|タグ|説明|例|
+|:-:|:-:|:-:|
+|`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは`chatFormatMessage`で指定する|`<message>`|
+|`<jp:[prefix]:[suffix]>`|日本語化されたメッセージ<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<jp: (:)>`|
