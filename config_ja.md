@@ -19,6 +19,14 @@
 PluginMessageを使用してSeleneChatを実行しているプロキシサーバー(Bungeecord,Velocity)にメッセージ内容を送るかどうか。
 
 
+### useSeleneChatFormat
+対応サーバー: Spigot  
+可能な値: `Boolean`
+
+Minecraft標準のメッセージ形式で送信するか、SeleneChat独自のフォーマットで送信するかを選びます。  
+`true`だとSeleneChatのフォーマットを使用します。
+
+
 ### shouldReceivePluginMessage
 対応サーバー: Bungeecord, Velocity  
 可能な値: `Boolean`
