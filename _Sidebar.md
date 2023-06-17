@@ -1,5 +1,5 @@
-# 日本語
+# Japanese
 [config.yml](config_ja)
 
-# 英語
+# English
 config.yml(WIP)
