@@ -65,3 +65,17 @@ https://docs.advntr.dev/minimessage/format.html
 |:-:|:-:|:-:|
 |`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは`chatFormatMessage`で指定する|`<message>`|
 |`<jp:[prefix]:[suffix]>`|日本語化されたメッセージ<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<jp: (:)>`|
+
+
+### chatFormatPrivateMessage
+対応サーバー: すべて  
+可能な値: `String`
+
+プライベートメッセージのフォーマットを指定します。  
+MiniMessageのタグを使うことができます。  
+https://docs.advntr.dev/minimessage/format.html
+|タグ|説明|例|
+|:-:|:-:|:-:|
+|`<sender>`|送信者のディスプレイネーム|`<sender>`|
+|`<receiver>`|受信者のディスプレイネーム|`<receiver>`|
+|`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは`chatFormatMessage`で指定する|`<message>`|
