@@ -51,6 +51,8 @@ https://docs.advntr.dev/minimessage/format.html
 |:-:|:-:|:-:|
 |`<sender>`|発言者のディスプレイネーム|`<sender>`|
 |`<server:[prefix]:[suffix]>`|発言者がいるサーバー名<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<server: (:)>`|
+|`<date>`|送信された日付|`<date>`|
+|`<time>`|送信された時刻|`<time>`|
 |`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは[chatFormatMessage](#chatFormatMessage)で指定する|`<message>`|
 
 
@@ -80,4 +82,20 @@ https://docs.advntr.dev/minimessage/format.html
 |`<senderserver:[prefix]:[suffix]>`|発言者がいるサーバー名<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<senderserver:@:>`|
 |`<receiver>`|受信者のディスプレイネーム|`<receiver>`|
 |`<receiverserver:[prefix]:[suffix]>`|受信者がいるサーバー名<br>`[prefix]`,`[suffix]`に接頭辞、接尾辞を付け足せます|`<receiverserver:@:>`|
+|`<date>`|送信された日付|`<date>`|
+|`<time>`|送信された時刻|`<time>`|
 |`<message>`|メッセージ本文<br>メッセージ部分のフォーマットは[chatFormatMessage](#chatFormatMessage)で指定する|`<message>`|
+
+
+### dateFormat
+対応サーバー: すべて  
+可能な値: `String`
+
+チャットで表示される日付のフォーマットを指定します。
+
+
+### timeFormat
+対応サーバー: すべて  
+可能な値: `String`
+
+チャットで表示される時刻のフォーマットを指定します。
