@@ -2,13 +2,13 @@
 
 ### convertMode
 対応サーバー: すべて  
-可能な値: `none|hiragana|ime`
+可能な値: `none|kana|ime`
 
 チャットメッセージの日本語変換モードを指定します。
 |値|説明|
 |:-:|:-:|
 |none|変換を一切行わない|
-|hiragana|ひらがなに変換します|
+|kana|ひらがなに変換します|
 |ime|Google日本語入力のAPIを使用して変換します|
 
 
@@ -32,12 +32,6 @@ Minecraft標準のメッセージ形式で送信するか、SeleneChat独自の�
 可能な値: `Boolean`
 
 SeleneChatを実行しているSpigotサーバーからPluginMessageを受け取るかどうか。
-
-
-### shouldShowServerName
-対応サーバー: Bungeecord, Velocity  
-可能な値: `Boolean`
-
 
 
 ### chatFormat
